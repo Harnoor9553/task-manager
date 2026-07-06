@@ -13,9 +13,10 @@ const { notFound, errorHandler } = require('./middleware/errorMiddleware');
 const app = express();
 
 // --- Core middleware ---
+console.log("CLIENT_ORIGIN =", JSON.stringify(process.env.CLIENT_ORIGIN));
 app.use(
   cors({
-    origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173',
+    origin: "https://task-manager-gp7lw2l2z-harnoor-s-projects.vercel.app",
     credentials: true,
   })
 );
